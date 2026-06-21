@@ -1,0 +1,26 @@
+{
+  "name": "airo-llm-failover",
+  "version": "1.0.0",
+  "description": "Tiny retry, backoff, and model-fallback wrapper for any OpenAI-compatible chat API. Zero dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "openai",
+    "retry",
+    "backoff",
+    "fallback",
+    "failover",
+    "resilience"
+  ],
+  "files": [
+    "src"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
